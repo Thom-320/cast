@@ -1,13 +1,8 @@
-# REALLY IMPORTANT NOTE 
+# Cast — remote presentation control
 
-Ai wrote this readme, i apologize, i did read and removed the wrong and cringey things but still, this is written by ai
-The UI is vibe coded, i apolozize, i do not wanna touch javascript with a 10 foot pole.
+A self-hosted app to upload presentations (PDF, PPTX or Reveal.js HTML), turn them into web slides, and control them from your phone.
 
-# Cast - Remote Presentation Control System
-
-
-A self-hosted application that allows you to upload presentations (PDF/PPTX), convert them to web slides, and control them remotely from any device.
-
+Original project by [matwate](https://github.com/matwate/cast). This is a fork.
 
 ## Features
 
@@ -22,7 +17,7 @@ A self-hosted application that allows you to upload presentations (PDF/PPTX), co
 
 ```bash
 # Clone and enter the environment
-git clone <repository-url>
+git clone https://github.com/Thom-320/cast.git
 cd cast
 nix run .
 
@@ -40,6 +35,7 @@ WEBSOCKET_URL='ws://your-domain/ws/' nix run .
 - LibreOffice (headless)
 - pngquant
 - qrrs
+
 ### Installation
 
 ```bash
@@ -136,6 +132,6 @@ cast/
    - Generates presentation HTML with Reveal.js
    - Creates QR codes using qrrs
 
- Controllers: `ws://host:8080/?cast_code={code}&type=controller`
-``
+### WebSocket endpoints
 
+- Controllers: `ws://host:8080/?cast_code={code}&type=controller`
